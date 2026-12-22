@@ -1,7 +1,5 @@
 # Changelog
 
-Every KopiaLens release, newest first. The release pipeline copies a version's section into its GitHub release notes, so each heading must read `## [X.Y.Z] - YYYY-MM-DD`. Sections use `### Added`, `### Changed`, `### Fixed` (and `### Important` above them when something needs the reader's attention). One short line per change, in the user's words. 
-
 ## [1.1.1] - 2026-11-25
 
 ### Added
