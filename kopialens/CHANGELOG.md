@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2] - 2026-12-23
+
+### Fixed
+
+- KopiaLens uses almost no CPU while idle. Before, it kept about half a CPU core busy all the time.
+- KopiaLens reserves much less memory, most noticeably on processors with many cores.
+
 ## [1.1.1] - 2026-11-25
 
 ### Added
