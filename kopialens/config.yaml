@@ -1,7 +1,7 @@
 # KopiaLens as a Home Assistant add-on (app), published in AnshulJ999/homeassistant-addons
 # (packaging/homeassistant/README.md). version is stamped by the release pipeline from the release tag.
 name: KopiaLens
-version: "1.1.2"
+version: "2.0.0"
 slug: kopialens
 description: See what your Kopia backups hold, what takes the space, and clean them up.
 url: https://kopialens.com
@@ -44,6 +44,7 @@ privileged:
 # The index is rebuilt from the repositories, so Home Assistant backups leave it out (the patterns
 # match the end of the full path: "*_kopialens/" pins them to this add-on's data folder itself).
 backup_exclude:
+  - "*_kopialens/engine"
   - "*_kopialens/repo[0-9]*"
   - "*_kopialens/bz"
   - "*_kopialens/cache"

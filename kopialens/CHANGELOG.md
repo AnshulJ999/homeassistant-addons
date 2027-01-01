@@ -1,5 +1,45 @@
 # Changelog
 
+## [2.0.0] - 2027-01-01
+
+The KopiaLens you know, rebuilt in Rust and React: faster, smoother, and lighter.
+
+### What changes
+
+| | KopiaLens 1.x | KopiaLens 2.0 |
+|---|---|---|
+| **Dashboard** | The folders of one repository | Everything you back up, on one page. The old table is now **Sources** |
+| **Excluded** | Compared the sizes of folders | Compares every file, and names the rule that leaves it out |
+| **Simulate** | Showed you a result | Applies it too |
+| **Search** | One piece of text | Several words, exact text, and filters like `size:>1gb` |
+| **Recovery key** | Opened KopiaLens | Opens your repositories too |
+| **Backblaze without kopia** | The Backblaze pages | A Dashboard, drive lists, and tools of its own |
+| **On a phone** | The desktop page, squeezed | A layout of its own |
+
+### Also new
+
+- **Drive recovery:** see what you'd get back if a drive failed, and try it with one folder. It's in the new **Tools** tab. Restoring a whole drive needs Pro.
+- **Themes:** pick a main colour for any of them, or make your own.
+
+### Faster
+
+| | KopiaLens 1.1.2 | KopiaLens 2.0 |
+|---|---|---|
+| Nightly index of a 1.1 TB repository | 15 minutes | Under 20 seconds |
+| First search for a word, on a small server | 13 seconds | 0.1 seconds |
+
+### Important
+
+- KopiaLens opens in Teal now if you used Daylight or never chose a theme. You can change it in **Settings → Appearance**.
+- If you copy your index to another folder, that folder now also gets your settings, accounts, and key files.
+- Nothing that was free has moved to Pro, and your licence covers 2.0.
+
+### Fixed
+
+- More than 20 faults, among them a sign-in loop after turning HTTPS off, wrong times outside UTC, and restores that skipped missing files.
+
+[Read the whole story](https://github.com/AnshulJ999/KopiaLens/releases/tag/v2.0.0) or [see every change](https://kopialens.com/docs/whats-new-2).
+
 ## [1.1.2] - 2026-12-23
 
 ### Fixed
